@@ -1,0 +1,236 @@
+.aldi-brand {
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: #2B1206 !important;
+    letter-spacing: -0.5px;
+    text-decoration: none;
+}
+
+.aldi-brand .brand-dot {
+    color: #F26722;
+}
+
+.rollin-link {
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: #2B1206 !important;
+    letter-spacing: 0.3px;
+    transition: color 0.2s ease;
+}
+
+.rollin-link:hover,
+.rollin-link.active {
+    color: #F26722 !important;
+}
+
+.btn-rollin-yellow {
+    background-color: #FCE83A;
+    color: #2B1206;
+    font-size: 0.8rem;
+    font-weight: 800;
+    border: 1.5px solid #2B1206;
+    letter-spacing: 0.3px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-rollin-yellow:hover {
+    background-color: #f5df22;
+    color: #2B1206;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 0 #2B1206;
+}
+
+
+/*Produk*/
+.produk-card {
+    border-radius: 22px;
+    padding: 16px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.produk-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 32px rgba(0, 0, 0, 0.14);
+}
+
+.card-theme-cream {
+    background-color: #EFECE6;
+    color: #1A1A1A;
+}
+
+.card-theme-cream .produk-img-wrapper {
+    background-color: #2563EB;
+}
+
+.card-theme-cream .produk-watermark {
+    color: #111111;
+}
+
+.card-theme-cream .barcode-bars {
+    background: repeating-linear-gradient(
+        90deg,
+        #1A1A1A 0px, #1A1A1A 2px,
+        transparent 2px, transparent 4px,
+        #1A1A1A 4px, #1A1A1A 5px,
+        transparent 5px, transparent 8px,
+        #1A1A1A 8px, #1A1A1A 11px,
+        transparent 11px, transparent 13px
+    );
+}
+
+.card-theme-blue {
+    background-color: #2563EB;
+    color: #F4F2ED;
+}
+
+.card-theme-blue .produk-img-wrapper {
+    background-color: #EFECE6;
+}
+
+.card-theme-blue .produk-watermark {
+    color: #111111;
+}
+
+.card-theme-blue .barcode-bars {
+    background: repeating-linear-gradient(
+        90deg,
+        #111111 0px, #111111 2px,
+        transparent 2px, transparent 4px,
+        #111111 4px, #111111 5px,
+        transparent 5px, transparent 8px,
+        #111111 8px, #111111 11px,
+        transparent 11px, transparent 13px
+    );
+}
+
+.produk-img-wrapper {
+    height: 195px;
+    border-radius: 14px;
+}
+
+
+.produk-headline {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: 0.3px;
+}
+
+.meta-label {
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    opacity: 0.75;
+}
+
+.meta-value {
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.produk-desc {
+    font-size: 0.75rem;
+    line-height: 1.35;
+    opacity: 0.85;
+}
+
+.produk-price {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.produk-barcode {
+    width: 82px;
+}
+
+.barcode-bars {
+    height: 26px;
+    width: 100%;
+    border-radius: 1px;
+}
+
+.barcode-num {
+    display: block;
+    font-size: 0.55rem;
+    letter-spacing: 1.5px;
+    margin-top: 2px;
+    opacity: 0.85;
+}
+
+
+/*Detail Produk*/
+.detail-back-link {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.05rem;
+    color: #2B1206;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease;
+}
+
+.detail-back-link:hover {
+    color: #F26722;
+}
+
+.detail-card {
+    background-color: #FFFFFF;
+    border-radius: 26px;
+    box-shadow: 0 12px 30px rgba(43, 18, 6, 0.06);
+}
+
+.detail-img-wrapper {
+    height: 420px;
+    border-radius: 20px;
+    background-color: #EFECE6;
+}
+
+.detail-category-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background-color: #6927B8;
+    color: #FFFFFF;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    z-index: 2;
+}
+
+.detail-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 2.6rem;
+    font-weight: 900;
+    color: #2B1206;
+    line-height: 1.05;
+}
+
+.detail-price {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #F26722;
+}
+
+.detail-desc {
+    color: #4A372D;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+.detail-info-box {
+    background-color: #FBF7F4;
+    border: 1px solid #EFEAE6;
+    color: #2B1206;
+}
+
+@media (max-width: 768px) {
+    .detail-img-wrapper {
+        height: 280px;
+    }
+    .detail-title {
+        font-size: 2rem;
+    }
+}
