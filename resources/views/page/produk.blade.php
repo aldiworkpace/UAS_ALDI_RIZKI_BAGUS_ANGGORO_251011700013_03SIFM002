@@ -1,16 +1,13 @@
 @extends('layouts.app')
 
 @section('content')
-    <div class="container py-5" style="background-color:rgb(255, 255, 255) ; border-radius: 30px;">
+    <div class="container py-5">
         <div class="row px-4 g-4">
             <div
                 class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4 pb-3 border-bottom">
                 <div>
                     <h1 class="fw-bolder text-uppercase text-dark mb-1 display-6">
                         PRODUK KAMI<span class="text-warning">.</span>
-                        <span class="badge bg-warning text-dark border border-dark rounded-pill fs-6 align-middle ms-1">
-                            FRESH
-                        </span>
                     </h1>
                 </div>
             </div>

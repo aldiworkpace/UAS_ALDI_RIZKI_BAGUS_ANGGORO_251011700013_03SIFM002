@@ -8,6 +8,7 @@
     <title>UMKM WITH ALDI</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/home.css') }}">
 </head>
 
 <body style="background-color: #fef3e6;">

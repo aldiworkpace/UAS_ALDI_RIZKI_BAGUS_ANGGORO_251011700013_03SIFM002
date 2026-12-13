@@ -12,6 +12,8 @@ class Produk extends Model
 
     protected $table = 'produks';
     protected $primaryKey = 'id_produk';
+    public $incrementing = false;
+    protected $keyType = 'string';
 
     protected $fillable = [
         'gambar',

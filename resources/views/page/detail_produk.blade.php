@@ -55,8 +55,7 @@
                             <div class="col-6">
                                 <div class="detail-info-box p-3 rounded-3">
                                     <span class="meta-label d-block">KODE PRODUK</span>
-                                    <span
-                                        class="fw-bold small">UMKM-{{ str_pad($produks->id_produk, 4, '0', STR_PAD_LEFT) }}</span>
+                                    <span class="fw-bold small">{{ $produks->id_produk }}</span>
                                 </div>
                             </div>
                         </div>
