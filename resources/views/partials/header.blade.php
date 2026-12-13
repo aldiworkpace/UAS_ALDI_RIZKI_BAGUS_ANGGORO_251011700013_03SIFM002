@@ -1,5 +1,5 @@
 <img src="{{ asset('images/wave.svg') }}" alt="wave" class="position-absolute top-0 start-0 w-100 z-0"
-    style="transform: scaleY(-1);filter: drop-shadow(0px -8px 10px rgba(0, 0, 0, 0.587)); pointer-events: none;">
+    style="transform: scaleY(-1);filter: drop-shadow(0px -8px 0px #FCE83A) drop-shadow(0px -6px 10px rgba(0, 0, 0, 0.35)); pointer-events: none;">
 
 <nav class="navbar navbar-expand-lg navbar-rollin bg-transparent py-3 position-relative z-2">
     <div class="container">

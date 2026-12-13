@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="{{ asset('css/home.css') }}">
 </head>
 
-<body style="background-color: #fef3e6;">
+<body style="background-color: #fffaf4;">
     <header class="">
         @include('partials.header')
     </header>

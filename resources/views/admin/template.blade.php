@@ -7,12 +7,15 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>@yield('title', 'Admin Dashboard') ALDI UMKM</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
-
+    <meta name="api-token" content="{{ session('api_token') }}">
     <link rel="stylesheet" href="{{ asset('DataTables/datatables.min.css') }}">
     <link rel="stylesheet" href="{{ asset('DataTables/toastr.min.css') }}">
     <script src="{{ asset('DataTables/jquery-3.6.1.js') }}"></script>
     <script src="{{ asset('DataTables/datatables.min.js') }}"></script>
     <script src="{{ asset('DataTables/toastr.min.js') }}"></script>
+    <script>
+        const API_TOKEN = "{{ session('api_token') }}";
+    </script>
 
     <style>
         body {
@@ -141,7 +144,8 @@
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link {{ Request::routeIs('admin.users.*') ? 'active' : '' }}" href="#">
+                    <a class="nav-link {{ Request::routeIs('admin.users.*') ? 'active' : '' }}"
+                        href="{{ route('admin.users.index') }}">
                         <i class="bi bi-people-fill"></i> Users
                     </a>
                 </li>
@@ -153,7 +157,7 @@
             </ul>
 
             <div class="pt-3 mt-3 border-top">
-                <a href="{{ url('/') }}" class="nav-link text-danger fw-semibold">
+                <a href="{{ route('logout') }}" class="nav-link text-danger fw-semibold">
                     <i class="bi bi-box-arrow-left"></i> Log Out
                 </a>
             </div>

@@ -5,13 +5,13 @@
 @section('content')
     <section class="py-5 py-lg-5" style="color: #2B1206;">
         <div class="py-3 px-5">
-            <div class="p-4 p-md-5 mb-5 position-relative overflow-hidden shadow-sm">
+            <div class="p-4 p-md-5 mb-5 position-relative overflow-hidden">
 
                 <div class="row align-items-center g-4 g-lg-5 position-relative z-1">
                     <div class="col-12 col-lg-6">
                         <h1 class="fw-bolder text-uppercase mb-3"
                             style="font-size: clamp(3rem, 7vw, 5.2rem); line-height: 0.92; letter-spacing: -2px;">
-                            NGEMIL
+                            KULINER
                             <span class="badge rounded-pill text-white align-middle shadow-sm"
                                 style="background-color: #2E8B57; font-size: 0.9rem; transform: rotate(-8deg); margin-left: -10px;">
                                 TERLARIS
@@ -25,7 +25,7 @@
 
                         <h2 class="fw-bolder text-uppercase mb-3"
                             style="font-size: clamp(1.15rem, 2.2vw, 1.55rem); line-height: 1.25;">
-                            MENYEDIAKAN BERBAGAI JENIS PRODUK CAMILAN DAN MINUMAN UMKM
+                            PENYEDIA PROMOSI BERBAGAI JENIS PRODUK CAMILAN DAN MINUMAN UMKM
                         </h2>
 
                         <p class="text-secondary mb-4" style="max-width: 460px; font-size: 0.98rem;">
@@ -45,7 +45,7 @@
                             style="max-height: 470px; filter: drop-shadow(0 18px 25px rgba(43, 18, 6, 0.28));">
 
                         <div class="position-absolute bottom-0 end-0 bg-white fw-bolder text-center px-3 py-2 rounded-3 shadow-sm"
-                            style="border: 2px solid #2B1206; font-size: 0.85rem; line-height: 1.1; transform: rotate(-6deg);">
+                            style="font-size: 0.85rem; line-height: 1.1; transform: rotate(-6deg);">
                             100%<br>HALAL
                         </div>
                     </div>
@@ -54,7 +54,7 @@
 
             <div class="row align-items-center g-4 px-2">
                 <div class="col-12 col-lg-5">
-                    <h2 class="fw-bolder text-uppercase mb-0" style="font-size: clamp(1.8rem, 3.5vw, 2.5rem);">
+                    <h2 class="fw-bolder text-uppercase mb-0 px-5" style="font-size: clamp(1.8rem, 3.5vw, 2.5rem);">
                         PRODUK TERBARU KAMI
                     </h2>
                 </div>
@@ -102,7 +102,14 @@
 
                 </div>
                 @include('home.produk')
+                @include('home.gallery')
+                @include('home.cta')
+
             </div>
+        </div>
+        <div class="position-relative w-100" style="height: 0; z-index: -1;">
+            <img src="{{ asset('images/decor.png') }}" class="position-absolute"
+                style="top: -700px; left: 8%; max-width: 500px;">
         </div>
     </section>
 @endsection

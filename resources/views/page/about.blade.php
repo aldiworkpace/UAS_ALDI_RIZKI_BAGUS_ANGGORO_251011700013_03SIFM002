@@ -22,12 +22,14 @@
                         MENYEDIAKAN CAMILAN UNTUK SEMUA KALANGAN
                     </h2>
                     <p class="text-secondary mb-3" style="line-height: 1.75;">
-                        <strong>ALDI UMKM</strong>Pamulang, Tangerang Selatan sebagai produk kuliner UMKM yang menghadirkan
+                        <strong>ALDI UMKM</strong> Pamulang, Tangerang Selatan sebagai penyedia promosi produk kuliner UMKM
+                        yang
+                        menghadirkan
                         berbagai macam produk kuliner dan cemilan UMKM
                         lokal mulai dari keripik, kue tradisional, masakan rumahan, hingga minuman.
                     </p>
                     <p class="text-secondary mb-4" style="line-height: 1.75;">
-                        Setiap produk dibuat dalam skala rumahan dengan bahan pilihan, tanpa pengawet berlebih, dan
+                        Setiap produk dibuat dengan kualitas terbaik, dan
                         rasa serta kualitasnya selalu terjaga saat sampai di tangan pembeli.
                     </p>
 

@@ -16,6 +16,7 @@ class Produk extends Model
     protected $keyType = 'string';
 
     protected $fillable = [
+        'id_produk',
         'gambar',
         'nama_produk',
         'kategori',
